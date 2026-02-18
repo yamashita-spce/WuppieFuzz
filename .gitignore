@@ -19,3 +19,16 @@ reports/
 jacoco_report.exec
 endpointcoverage/
 version.hash
+
+# Research artifacts (evaluation results, logs, DBs)
+evaluation/results/
+evaluation/**/*.log
+evaluation/**/*.db
+evaluation/**/metadata.json
+evaluation/**/figure*.png
+evaluation/**/run_*.pid
+
+# Local settings and secrets
+.env
+.claude/
+.codex/
